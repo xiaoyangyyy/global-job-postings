@@ -1,0 +1,63 @@
+﻿source,primary_source,reason,keys_joined,records,condition_zh
+feder,stapply,successfactors_number,441907,843939,原始网址和去除首尾空格后的小写标题相同。另核对SuccessFactors 详情页职位号。keys_joined 为并入其他编号的岗位键数，records 为这些键涉及的来源记录数。
+feder,stapply,talentsoft_number,37355,75509,原始网址和去除首尾空格后的小写标题相同。另核对Talentsoft 详情页编号。keys_joined 为并入其他编号的岗位键数，records 为这些键涉及的来源记录数。
+feder,stapply,taiwanjobs_hire,31140,62367,原始网址和去除首尾空格后的小写标题相同。另核对台灣就業通招聘编号。keys_joined 为并入其他编号的岗位键数，records 为这些键涉及的来源记录数。
+freehire,usajobs,usajobs_control,30943,33639,原始网址和去除首尾空格后的小写标题相同。另核对USAJOBS 公告控制号。keys_joined 为并入其他编号的岗位键数，records 为这些键涉及的来源记录数。
+feder,direct,teamtailor_path,26961,46941,原始网址和去除首尾空格后的小写标题相同。另核对Teamtailor 详情路径中的岗位编号。keys_joined 为并入其他编号的岗位键数，records 为这些键涉及的来源记录数。
+arbetsformedlingen,arbetsformedlingen,af_public_number,19708,19708,原始网址和去除首尾空格后的小写标题相同。另核对瑞典公共就业网链接的公告编号、日期、雇主和地点。keys_joined 为并入其他编号的岗位键数，records 为这些键涉及的来源记录数。
+wdc,openjobs,archive_detail_date,16000,19385,原始网址和去除首尾空格后的小写标题相同。另核对归档详情链接及对应的相同日期，已知雇主无冲突。keys_joined 为并入其他编号的岗位键数，records 为这些键涉及的来源记录数。
+feder,jobintel,empleate_number,14658,149721,原始网址和去除首尾空格后的小写标题相同。另核对西班牙 Empléate 链接中的招聘编号。keys_joined 为并入其他编号的岗位键数，records 为这些键涉及的来源记录数。
+headcount,usajobs,usajobs_control,12195,14814,原始网址和去除首尾空格后的小写标题相同。另核对USAJOBS 公告控制号。keys_joined 为并入其他编号的岗位键数，records 为这些键涉及的来源记录数。
+feder,jobintel,native_path_id,12066,85912,原始网址和去除首尾空格后的小写标题相同。另核对详情页路径中的职位编号。keys_joined 为并入其他编号的岗位键数，records 为这些键涉及的来源记录数。
+freehire,openjobs,recruitee_slug_date,8368,10034,原始网址和去除首尾空格后的小写标题相同。另核对Recruitee 详情路径和发布日期。keys_joined 为并入其他编号的岗位键数，records 为这些键涉及的来源记录数。
+wdc,usajobs,usajobs_control,6131,6514,原始网址和去除首尾空格后的小写标题相同。另核对USAJOBS 公告控制号。keys_joined 为并入其他编号的岗位键数，records 为这些键涉及的来源记录数。
+freehire,direct,recruitee_slug_date,5766,8202,原始网址和去除首尾空格后的小写标题相同。另核对Recruitee 详情路径和发布日期。keys_joined 为并入其他编号的岗位键数，records 为这些键涉及的来源记录数。
+feder,stapply,comeet_id,4479,9917,原始网址和去除首尾空格后的小写标题相同。另核对Comeet 职位编号。keys_joined 为并入其他编号的岗位键数，records 为这些键涉及的来源记录数。
+freehire,stapply,recruitee_slug_date,4292,5293,原始网址和去除首尾空格后的小写标题相同。另核对Recruitee 详情路径和发布日期。keys_joined 为并入其他编号的岗位键数，records 为这些键涉及的来源记录数。
+headcount,direct,recruitee_slug_date,3990,3990,原始网址和去除首尾空格后的小写标题相同。另核对Recruitee 详情路径和发布日期。keys_joined 为并入其他编号的岗位键数，records 为这些键涉及的来源记录数。
+feder,stapply,detail_employer_location_or_week,2419,5191,原始网址和去除首尾空格后的小写标题相同。另核对详情链接及雇主相同，已知地点无冲突，且地点相同或日期相距至多七天。keys_joined 为并入其他编号的岗位键数，records 为这些键涉及的来源记录数。
+feder,stapply,detail_fields_equal,2134,3088,原始网址和去除首尾空格后的小写标题相同。另核对详情链接、雇主、地点、日期均相同。keys_joined 为并入其他编号的岗位键数，records 为这些键涉及的来源记录数。
+feder,direct,recruitee_slug_date,1995,9722,原始网址和去除首尾空格后的小写标题相同。另核对Recruitee 详情路径和发布日期。keys_joined 为并入其他编号的岗位键数，records 为这些键涉及的来源记录数。
+headcount,openjobs,recruitee_slug_date,1910,1910,原始网址和去除首尾空格后的小写标题相同。另核对Recruitee 详情路径和发布日期。keys_joined 为并入其他编号的岗位键数，records 为这些键涉及的来源记录数。
+wdc,wdc,archive_full_fields,1808,3014,原始网址和去除首尾空格后的小写标题相同。另核对归档记录的雇主、地点、日期均相同。keys_joined 为并入其他编号的岗位键数，records 为这些键涉及的来源记录数。
+wdc,openjobs,native_path_id,1499,1551,原始网址和去除首尾空格后的小写标题相同。另核对详情页路径中的职位编号。keys_joined 为并入其他编号的岗位键数，records 为这些键涉及的来源记录数。
+freehire,headcount,workday_req,1427,1427,原始网址和去除首尾空格后的小写标题相同。另核对Workday 招聘站点和需求编号。keys_joined 为并入其他编号的岗位键数，records 为这些键涉及的来源记录数。
+headcount,headcount,adp_reference,1393,1393,原始网址和去除首尾空格后的小写标题相同。另核对ADP 的招聘参考号和雇主。keys_joined 为并入其他编号的岗位键数，records 为这些键涉及的来源记录数。
+feder,stapply,teamtailor_path,1323,2192,原始网址和去除首尾空格后的小写标题相同。另核对Teamtailor 详情路径中的岗位编号。keys_joined 为并入其他编号的岗位键数，records 为这些键涉及的来源记录数。
+headcount,stapply,recruitee_slug_date,1295,1295,原始网址和去除首尾空格后的小写标题相同。另核对Recruitee 详情路径和发布日期。keys_joined 为并入其他编号的岗位键数，records 为这些键涉及的来源记录数。
+freehire,openjobs,recruitee_slug_employer,1074,1289,原始网址和去除首尾空格后的小写标题相同。另核对Recruitee 详情路径、雇主和地点。keys_joined 为并入其他编号的岗位键数，records 为这些键涉及的来源记录数。
+feder,headcount,successfactors_number,955,1266,原始网址和去除首尾空格后的小写标题相同。另核对SuccessFactors 详情页职位号。keys_joined 为并入其他编号的岗位键数，records 为这些键涉及的来源记录数。
+feder,usajobs,usajobs_control,905,8962,原始网址和去除首尾空格后的小写标题相同。另核对USAJOBS 公告控制号。keys_joined 为并入其他编号的岗位键数，records 为这些键涉及的来源记录数。
+feder,jobintel,detail_employer_location_or_week,766,2709,原始网址和去除首尾空格后的小写标题相同。另核对详情链接及雇主相同，已知地点无冲突，且地点相同或日期相距至多七天。keys_joined 为并入其他编号的岗位键数，records 为这些键涉及的来源记录数。
+feder,jobintel,detail_fields_equal,692,2922,原始网址和去除首尾空格后的小写标题相同。另核对详情链接、雇主、地点、日期均相同。keys_joined 为并入其他编号的岗位键数，records 为这些键涉及的来源记录数。
+wdc,stapply,native_ids_equal,660,764,原始网址和去除首尾空格后的小写标题相同。另核对来源编号一致且出现在链接路径中。keys_joined 为并入其他编号的岗位键数，records 为这些键涉及的来源记录数。
+freehire,direct,recruitee_slug_employer,656,875,原始网址和去除首尾空格后的小写标题相同。另核对Recruitee 详情路径、雇主和地点。keys_joined 为并入其他编号的岗位键数，records 为这些键涉及的来源记录数。
+freehire,openjobs,recruitee_slug_city,580,684,原始网址和去除首尾空格后的小写标题相同。另核对Recruitee 详情路径、城市和雇主名称，日期相差不超过 31 天。keys_joined 为并入其他编号的岗位键数，records 为这些键涉及的来源记录数。
+feder,openjobs,successfactors_number,428,489,原始网址和去除首尾空格后的小写标题相同。另核对SuccessFactors 详情页职位号。keys_joined 为并入其他编号的岗位键数，records 为这些键涉及的来源记录数。
+wdc,stapply,successfactors_number,355,404,原始网址和去除首尾空格后的小写标题相同。另核对SuccessFactors 详情页职位号。keys_joined 为并入其他编号的岗位键数，records 为这些键涉及的来源记录数。
+freehire,direct,recruitee_slug_city,326,451,原始网址和去除首尾空格后的小写标题相同。另核对Recruitee 详情路径、城市和雇主名称，日期相差不超过 31 天。keys_joined 为并入其他编号的岗位键数，records 为这些键涉及的来源记录数。
+wdc,stapply,native_path_id,297,308,原始网址和去除首尾空格后的小写标题相同。另核对详情页路径中的职位编号。keys_joined 为并入其他编号的岗位键数，records 为这些键涉及的来源记录数。
+freehire,openapply,ats_code,176,176,原始网址和去除首尾空格后的小写标题相同。另核对招聘系统链接中的职位标识。keys_joined 为并入其他编号的岗位键数，records 为这些键涉及的来源记录数。
+headcount,openapply,ats_code,121,121,原始网址和去除首尾空格后的小写标题相同。另核对招聘系统链接中的职位标识。keys_joined 为并入其他编号的岗位键数，records 为这些键涉及的来源记录数。
+feder,stapply,recruitee_slug_date,97,903,原始网址和去除首尾空格后的小写标题相同。另核对Recruitee 详情路径和发布日期。keys_joined 为并入其他编号的岗位键数，records 为这些键涉及的来源记录数。
+headcount,stapply,recruitee_slug_city,66,66,原始网址和去除首尾空格后的小写标题相同。另核对Recruitee 详情路径、城市和雇主名称，日期相差不超过 31 天。keys_joined 为并入其他编号的岗位键数，records 为这些键涉及的来源记录数。
+feder,direct,recruitee_slug_city,43,128,原始网址和去除首尾空格后的小写标题相同。另核对Recruitee 详情路径、城市和雇主名称，日期相差不超过 31 天。keys_joined 为并入其他编号的岗位键数，records 为这些键涉及的来源记录数。
+headcount,stapply,talentsoft_number,39,39,原始网址和去除首尾空格后的小写标题相同。另核对Talentsoft 详情页编号。keys_joined 为并入其他编号的岗位键数，records 为这些键涉及的来源记录数。
+headcount,direct,recruitee_slug_city,33,33,原始网址和去除首尾空格后的小写标题相同。另核对Recruitee 详情路径、城市和雇主名称，日期相差不超过 31 天。keys_joined 为并入其他编号的岗位键数，records 为这些键涉及的来源记录数。
+feder,direct,detail_fields_equal,25,44,原始网址和去除首尾空格后的小写标题相同。另核对详情链接、雇主、地点、日期均相同。keys_joined 为并入其他编号的岗位键数，records 为这些键涉及的来源记录数。
+wdc,openjobs,successfactors_number,21,22,原始网址和去除首尾空格后的小写标题相同。另核对SuccessFactors 详情页职位号。keys_joined 为并入其他编号的岗位键数，records 为这些键涉及的来源记录数。
+feder,stapply,recruitee_slug_employer,19,69,原始网址和去除首尾空格后的小写标题相同。另核对Recruitee 详情路径、雇主和地点。keys_joined 为并入其他编号的岗位键数，records 为这些键涉及的来源记录数。
+feder,openapply,ats_code,18,19,原始网址和去除首尾空格后的小写标题相同。另核对招聘系统链接中的职位标识。keys_joined 为并入其他编号的岗位键数，records 为这些键涉及的来源记录数。
+headcount,openjobs,recruitee_slug_city,16,16,原始网址和去除首尾空格后的小写标题相同。另核对Recruitee 详情路径、城市和雇主名称，日期相差不超过 31 天。keys_joined 为并入其他编号的岗位键数，records 为这些键涉及的来源记录数。
+wdc,jobintel,native_path_id,13,13,原始网址和去除首尾空格后的小写标题相同。另核对详情页路径中的职位编号。keys_joined 为并入其他编号的岗位键数，records 为这些键涉及的来源记录数。
+freehire,openjobs,teamtailor_path,9,9,原始网址和去除首尾空格后的小写标题相同。另核对Teamtailor 详情路径中的岗位编号。keys_joined 为并入其他编号的岗位键数，records 为这些键涉及的来源记录数。
+wdc,openjobdata,ats_number,6,6,原始网址和去除首尾空格后的小写标题相同。另核对招聘系统详情路径中的职位编号。keys_joined 为并入其他编号的岗位键数，records 为这些键涉及的来源记录数。
+wdc,openjobdata,native_path_id,5,5,原始网址和去除首尾空格后的小写标题相同。另核对详情页路径中的职位编号。keys_joined 为并入其他编号的岗位键数，records 为这些键涉及的来源记录数。
+wdc,stapply,detail_fields_equal,5,5,原始网址和去除首尾空格后的小写标题相同。另核对详情链接、雇主、地点、日期均相同。keys_joined 为并入其他编号的岗位键数，records 为这些键涉及的来源记录数。
+freehire,direct,teamtailor_path,3,3,原始网址和去除首尾空格后的小写标题相同。另核对Teamtailor 详情路径中的岗位编号。keys_joined 为并入其他编号的岗位键数，records 为这些键涉及的来源记录数。
+freehire,stapply,teamtailor_path,3,3,原始网址和去除首尾空格后的小写标题相同。另核对Teamtailor 详情路径中的岗位编号。keys_joined 为并入其他编号的岗位键数，records 为这些键涉及的来源记录数。
+headcount,jobintel,native_path_id,2,2,原始网址和去除首尾空格后的小写标题相同。另核对详情页路径中的职位编号。keys_joined 为并入其他编号的岗位键数，records 为这些键涉及的来源记录数。
+headcount,direct,teamtailor_path,2,2,原始网址和去除首尾空格后的小写标题相同。另核对Teamtailor 详情路径中的岗位编号。keys_joined 为并入其他编号的岗位键数，records 为这些键涉及的来源记录数。
+freehire,openjobs,successfactors_number,2,2,原始网址和去除首尾空格后的小写标题相同。另核对SuccessFactors 详情页职位号。keys_joined 为并入其他编号的岗位键数，records 为这些键涉及的来源记录数。
+freehire,stapply,detail_employer_location_or_week,1,1,原始网址和去除首尾空格后的小写标题相同。另核对详情链接及雇主相同，已知地点无冲突，且地点相同或日期相距至多七天。keys_joined 为并入其他编号的岗位键数，records 为这些键涉及的来源记录数。
+wdc,stapply,comeet_id,1,1,原始网址和去除首尾空格后的小写标题相同。另核对Comeet 职位编号。keys_joined 为并入其他编号的岗位键数，records 为这些键涉及的来源记录数。

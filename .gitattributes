@@ -1,0 +1,4 @@
+* text=auto eol=lf
+metadata/** -text
+*.parquet binary
+*.zip binary

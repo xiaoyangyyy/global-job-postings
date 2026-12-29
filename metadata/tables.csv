@@ -1,0 +1,4 @@
+﻿table,path,files,rows,bytes,unique_job_keys,row_key,unit_zh
+ats_daily,ats_daily/**/*.parquet,78,129175320,1035135817,4147682,observed_on + job_key,一个岗位在一个 ATS 归档日的观测，同一岗位跨日会再次出现。可用 job_key 和主表关联。日期缺口未补写。ats_days 中 below_half_platform_median=1 表示当日记录少于该平台各归档日中位数的一半，可能有覆盖缺口。
+postings,postings/**/*.parquet,118,104731971,5372289665,104731971,job_key,按来源编号、招聘站点和规范化链接等合并，含按日归档对应的岗位。跨平台转载可能分列。主表行数不能当作真实招聘人数。
+archive_links,archive_links/*.parquet,58,41299419,1590902277,,link_key,来自归档网页索引的链接线索，单独存放。没有计入按日观测或岗位主表。

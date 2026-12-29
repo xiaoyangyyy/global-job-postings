@@ -1,0 +1,63 @@
+﻿table,position,field,parquet_type,meaning_zh
+ats_daily,1,job_key,uint64,64 位无符号岗位关联键，可关联按日表与主表。优先采用来源内编号或职位详情链接。部分平台从链接路径或查询参数区分企业号与职位号。跨来源对完整网址相同、标题去除首尾空格并转小写后相同的记录，进一步对照职位编号或企业、地点和日期等信息。缺可靠编号时根据企业、标题及可用地点等信息合并。同一企业多次发布同名岗位可能被合并，转载、改名或跨平台发布也可能分列。建议按整数或字符串读取，避免浮点舍入。
+ats_daily,2,observed_on,date32[day],该职位确实出现过的归档日期。只保留源中有记录的日期。不能据日期缺口推断停招。
+ats_daily,3,platform,string,标准化后的 ATS 或招聘来源标识。网页结构化数据使用原站域名。
+ats_daily,4,posting_id,string,源档案里的完整岗位标识，含 ATS 和招聘站点等信息。
+ats_daily,5,source_slug,string,来源提供的招聘板标识，不一定等于企业全称。
+ats_daily,6,company,string,来源所示企业或招聘方。部分 ATS 归档通过平台和唯一匹配的企业招聘板补全。俄罗斯来源的 org: 前缀为法人组织代码。缺失留空。
+ats_daily,7,title,string,来源中的职位名称，保留原语言。对部分可逆字符编码错误进行修复，清理 HTML 实体和疑似邮箱。部分 Qreer 网页中误入标题的收藏按钮文字已去除。
+ats_daily,8,location,string,入选记录的地点、多个地点的并列文本或来源地区码。多个地点不扩增成多行。同一发布编号跨多个门店时，此字段可能仅包含其中一个地点。
+ats_daily,9,department,string,来源提供的部门名称。
+ats_daily,10,employment_type,string,原始雇佣类别或合同属性，各数据源编码不统一。
+ats_daily,11,remote,bool,源站远程标志，为空表示未知。false 也可能包括混合办公。
+ats_daily,12,posted_at,string,来源提供的原始时间文本，保留时区或日期精度。部分早期数据使用更新时间。
+ats_daily,13,updated_at,string,来源提供的更新时间文本，可能为空。
+ats_daily,14,salary_min,double,原币种、原周期薪资下限。未换算，非正值和上下界颠倒的无效金额留空。
+ats_daily,15,salary_max,double,原币种、原周期薪资上限。若来源只提供单个明确金额，两端可能相同。
+ats_daily,16,salary_currency,string,薪资币种，口径随来源变化，不统一折算。
+ats_daily,17,salary_period,string,原薪资周期。未标明单位时不推定为年薪。
+ats_daily,18,url,string,公开来源链接，可能指向列表、历史页面或已过期的页面。对部分疑似会话或个人参数做了清理。
+postings,1,job_key,uint64,64 位无符号岗位关联键，可关联按日表与主表。优先采用来源内编号或职位详情链接。部分平台从链接路径或查询参数区分企业号与职位号。跨来源对完整网址相同、标题去除首尾空格并转小写后相同的记录，进一步对照职位编号或企业、地点和日期等信息。缺可靠编号时根据企业、标题及可用地点等信息合并。同一企业多次发布同名岗位可能被合并，转载、改名或跨平台发布也可能分列。建议按整数或字符串读取，避免浮点舍入。
+postings,2,provider,string,入选主记录的采集来源。见 sources.csv。
+postings,3,platform,string,标准化后的 ATS 或招聘来源标识。网页结构化数据使用原站域名。
+postings,4,posting_id,string,来源原有编号或带前缀的归档标识。编号的有效范围依平台和企业而定。
+postings,5,title,string,来源中的职位名称，保留原语言。对部分可逆字符编码错误进行修复，清理 HTML 实体和疑似邮箱。部分 Qreer 网页中误入标题的收藏按钮文字已去除。
+postings,6,company,string,来源所示企业或招聘方。部分 ATS 归档通过平台和唯一匹配的企业招聘板补全。俄罗斯来源的 org: 前缀为法人组织代码。缺失留空。
+postings,7,location,string,入选记录的地点、多个地点的并列文本或来源地区码。多个地点不扩增成多行。同一发布编号跨多个门店时，此字段可能仅包含其中一个地点。
+postings,8,country_code,string,国家或地区代码，通常为两位 ISO 码。另保留 XK。缺失、多国或无法确认时可能为空。用于精确地域统计前可据 country_basis 筛除推断值。
+postings,9,posted_date,date32[day],来源报告的发布或创建日期，部分来源为更新时间。无法确认绝对日期或超出清洗范围时留空。
+postings,10,observed_from,date32[day],合并记录内可确认的最早收录日期。只有单次观测时等于 observed_to。
+postings,11,observed_to,date32[day],合并记录内可确认的最晚收录日期，不能据此确定实际下架或招满时间。
+postings,12,valid_through,date32[day],来源记录的截止日期或有效期，未来日期可能有效。
+postings,13,employment_type,string,原始雇佣类别或合同属性，各数据源编码不统一。
+postings,14,workplace_type,string,来源提供的远程、混合、现场等工作安排。缺失表示未知。
+postings,15,salary_min,double,原币种、原周期薪资下限。未换算，非正值和上下界颠倒的无效金额留空。
+postings,16,salary_max,double,原币种、原周期薪资上限。若来源只提供单个明确金额，两端可能相同。
+postings,17,salary_currency,string,薪资币种，口径随来源变化，不统一折算。
+postings,18,salary_period,string,原薪资周期。未标明单位时不推定为年薪。
+postings,19,url,string,公开来源链接，可能指向列表、历史页面或已过期的页面。对部分疑似会话或个人参数做了清理。
+postings,20,country_basis,string,source_fields 为标准化来源字段，country_label 为原地点文字中的国家名，sweden_scb 为瑞典来源与统计局地名匹配，russia_kladr 为原始 KLADR 代码与地区表准确匹配，regional_name 为特定区域来源与 ISO、CLDR 行政区名称匹配，location_agreement 为至少两个来源组的同一地点文本至少八次均指向同一国家。city_admin 为 GeoNames 城市与行政区组合，city_agreement 为 GeoNames 城市（至少 5 万人）在城市表中仅指向一个国家，且与不同招聘来源的地点记录相符。board_location 仅限缺国家的网页档案，须招聘站地区与地名表相符。地名取 ISO、CLDR、GeoNames 行政区或人口至少 5 千的居民点，并包含部分语言别名。cn_admin 为中国招聘档案中的地点与行政区划名单一致。推断值可能有误。
+postings,21,posted_date_basis,string,reported 为来源标注的职位日期，opening 为开放申请日期，created 为创建日期，inserted 为录入日期，updated 为更新日期，posted_or_updated 表示可能有更新时间，date_or_indexed 表示可能是档案收录日。缺日期则留空。
+postings,22,web_archive_year,int16,Web Data Commons 来源批次标记的年份。仅用于区分网页档案的时间范围，不能作为职位首次发布日期或确切在招日期。
+postings,23,ats_observed_days,uint16,按 job_key 实际关联到 ats_daily 的不同日期数，按日表没有该岗位时留空。首末日期之间可能有空档。
+postings,24,ats_first_observed,date32[day],该岗位在 ats_daily 中实际出现的最早日期。其他来源的收录时间另见 observed_from。
+postings,25,ats_last_observed,date32[day],该岗位在 ats_daily 中实际出现的最晚日期。其他来源的收录时间另见 observed_to。
+postings,26,source_part,string,主记录所出自的采集批次。按日来源的主表批次为 openapply-平台，按日期的来源文件见 ats_days.csv。
+postings,27,source_records,uint32,该岗位键在合并阶段对应的候选记录数。按日归档先按原始 ID 归并。不能解释为招聘人数或观测天数。
+postings,28,sources,string,同一岗位键匹配到的来源代码，以 | 分隔。首选记录根据识别范围、来源和字段完整性择取。
+postings,29,company_basis,string,source_or_directory 来自招聘来源或配套名录，organization_code 为机构代码，board_lookup 按平台和招聘板匹配企业名录，board_consensus 匹配同一平台、招聘板标识和网址主机，至少五个岗位编号的非空企业名一致，verified_board 经招聘站名核对。统计时可筛除推断值。招聘方可能是代理机构。
+postings,30,ats14,string,重点追踪的 14 个 ATS 之一。先匹配 platform 中的平台标签，再匹配原站或链接的域名。只按完整域名或其子域名识别。对应 postings/ats/平台/ 子目录，目录内记录已包含在主表。其余记录在 postings/other/ 下，包括其他 ATS、公共就业服务和网页档案等。空值表示未按该规则识别为这 14 个系统。
+postings,31,ats14_basis,string,platform 表示标准化来源平台直接指向该 ATS。platform_domain 表示平台字段为该 ATS 的域名。url_domain 表示该职位的来源链接位于该 ATS 域名。域名匹配只能说明页面所在平台，不能证明雇主内部实际使用的系统或数据是从该平台直接采集的。只看原平台标签可筛选此列为 platform。
+postings,32,posting_id_basis,string,说明 posting_id 的出处。source_reference 为来源提供、解析或带命名空间的参考编号，可能是归档方编号。archive_row 为采集时记录的文件行号或节点序号。web_fields_hash 根据网页地址、标题、招聘方和日期生成。url_hash 仅根据原网址生成。row_hash 为原始数据行指纹。url_id 为特定清洗中从 Apploi 详情链接恢复的编号。该列只说明所选主记录的编号来源，不能据此判断是否在招。
+archive_links,1,link_key,uint64,历史链接证据的 64 位键，与主表岗位键无直接对应关系。
+archive_links,2,board,string,抓取索引里的招聘网站域名。
+archive_links,3,pattern,string,识别链接的路径规则或 ATS 名称。仅用于辅助筛选。
+archive_links,4,tenant_hint,string,从路径或域名中读出的招聘站点标识，不保证是公司名称。
+archive_links,5,posting_id,string,从链接中提取的职位编号片段，未用招聘详情正文核实。
+archive_links,6,link_label,string,从招聘详情页路径读取的文本，可能包含企业、城市或其他字样。没有经过职位正文核实。
+archive_links,7,location_hint,string,链接路径提示的地点，非规范化地址。
+archive_links,8,url,string,归档中观测到的链接路径，删去查询串与片段。HTTP 200 不代表岗位目前有效。
+archive_links,9,first_observed,date32[day],所选网页索引内与该链接证据匹配的首次观测日期。
+archive_links,10,last_observed,date32[day],所选网页索引内与该链接证据匹配的末次观测日期。
+archive_links,11,last_crawl,string,最后一次观测的 Common Crawl 批次，原索引前缀为 CC-MAIN-。
+archive_links,12,evidence_rows,uint32,去重合并的链接证据条数，可能包括转载路径。

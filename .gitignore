@@ -1,0 +1,14 @@
+/postings/
+/ats_daily/
+/archive_links/
+/data/
+/.download-*/
+*.parquet
+!/metadata/inputs.parquet
+*.zip
+*.duckdb
+*.duckdb.wal
+__pycache__/
+.venv/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,36 @@
+﻿source,purpose_zh,url,raw_sha256
+stapply,企业名称和招聘站点匹配,https://storage.stapply.ai/jobs/v1/companies.parquet,47a3556d4893aafac857a8a8bb83cdfcaea49257770679b1801eb7ee85d880d1
+openjobdata,企业名称和招聘站点匹配,https://huggingface.co/datasets/scholarweave/Jobs-Dataset-v2/resolve/07730d25f70efefc1f91c2f01fdb6ac1069a6bc0/data/companies/snapshot_date%3D2026-09-26/part-00000.parquet,0cb8de6edb2a749183013df7f3408373e8d0a4bf13af0a0c9e13563ccd693e65
+HFLabs KLADR,招聘地所属地区名称与代码,https://raw.githubusercontent.com/hflabs/region/master/region.csv,24a153f8b55a7088bc454c271d56bb829f4f84a914a33851b960f6b4b419b949
+SCB,瑞典市镇、行政区名称,https://www.scb.se/contentassets/6a74a52b28994e2bbe23dcdd6754987c/knkopplingar_2026.xlsx,893b45248dd6bd243843ba829ae62514aaf082c2ec7a9e9bbfa0a73b1f56e2c5
+ISO 3166,国家和地区代码,https://raw.githubusercontent.com/lukes/ISO-3166-Countries-with-Regional-Codes/master/all/all.json,e1434e42786484b1841082a0a16cf27208691443dc6440d125ad81d49007ea42
+Unicode CLDR en,英文国名标准化,https://raw.githubusercontent.com/unicode-org/cldr-json/main/cldr-json/cldr-localenames-full/main/en/territories.json,1326fb3bcdf8b8cf63df73ea02ea7f8bf7a8362cbb60bd12bcdb53f3ad22bf04
+Unicode CLDR sv,瑞典文国名标准化,https://raw.githubusercontent.com/unicode-org/cldr-json/main/cldr-json/cldr-localenames-full/main/sv/territories.json,8f11c17116f5740ca6f0ccbe404542b65c678033594d1f0f027942131bd981cd
+"Aramente, CC BY 4.0",按公开企业招聘板代号匹配企业名称,https://huggingface.co/datasets/Aramente/eu-tech-jobs/resolve/1238fe4c0cb0831027b71d76c7f737b8f8d3289a/latest/companies.parquet,8d4e706b935444f1628e1b8aef858e3a9cfde570d45a7feb96092ecb7a3848b3
+Scholarweave Jobs Dataset v1,按归档当时的企业编号找回公司名称,https://huggingface.co/datasets/scholarweave/Jobs-Dataset/resolve/599d4d82f0945971d1b86759ba5cc87afbcba41a/data/companies/snapshot_date%3D2026-09-26/part-00000.parquet,0cb8de6edb2a749183013df7f3408373e8d0a4bf13af0a0c9e13563ccd693e65
+modood/Administrative-divisions-of-China (WTFPL),中国历史招聘档案省市及县级市名称匹配,https://raw.githubusercontent.com/modood/Administrative-divisions-of-China/master/dist/provinces.json,a7e6a230102fee054daa7f63d91ca8da4320c11a2ddd4e5f093999b579fd7d4f
+modood/Administrative-divisions-of-China (WTFPL),中国历史招聘档案省市及县级市名称匹配,https://raw.githubusercontent.com/modood/Administrative-divisions-of-China/master/dist/cities.json,3f569aaa0bfbeba72f1597657511c64f54107baae71710fef7146f390a41af32
+modood/Administrative-divisions-of-China (WTFPL),中国历史招聘档案省市及县级市名称匹配,https://raw.githubusercontent.com/modood/Administrative-divisions-of-China/master/dist/areas.json,fbe1575eecba4ffd4d50c3d2d6887bd873ceca6a203fb2d66698b5007826b6b6
+pycountry ISO 3166-2,区域性职位样本的行政区名匹配,https://raw.githubusercontent.com/pycountry/pycountry/main/src/pycountry/databases/iso3166-2.json,78c90ef7fc25b5c2631aac5f089bc9ff6ec22c025c05b6ddbc087a1f1be2e46a
+Unicode CLDR zh,区域性职位样本的行政区名匹配,https://raw.githubusercontent.com/unicode-org/cldr/main/common/subdivisions/zh.xml,4f875ffc235cba7c97092c95e4ccebb9805457bec159e37e0ef4b64abeda4cb8
+Unicode CLDR zh_Hant,区域性职位样本的行政区名匹配,https://raw.githubusercontent.com/unicode-org/cldr/main/common/subdivisions/zh_Hant.xml,26ff9a8c99719666c2cac5d4843f400a7b544f5fc6f449fea6842773b73b68b4
+Unicode CLDR ru,区域性职位样本的行政区名匹配,https://raw.githubusercontent.com/unicode-org/cldr/main/common/subdivisions/ru.xml,9ea401cea67c2a7b506340453a978569aa955457d108c3673a0776fe4d48329c
+Unicode CLDR en,区域性职位样本的行政区名匹配,https://raw.githubusercontent.com/unicode-org/cldr/main/common/subdivisions/en.xml,637705773cb923d63bf71abaf05e6246fd853ef98f143bd9796b11d2c5ac10c0
+Unicode CLDR ja,区域性职位样本的行政区名匹配,https://raw.githubusercontent.com/unicode-org/cldr/main/common/subdivisions/ja.xml,3e220ad56170802ec067d4d2836e1f98e62479293c19ee6dcbb451852eda4fe0
+Unicode CLDR pt,区域性职位样本的行政区名匹配,https://raw.githubusercontent.com/unicode-org/cldr/main/common/subdivisions/pt.xml,90184154e43949ea9e4d61a4570726addcad6f1cf0b12ef638f6ddb1fd7e422b
+Unicode CLDR es,区域性职位样本的行政区名匹配,https://raw.githubusercontent.com/unicode-org/cldr/main/common/subdivisions/es.xml,287bde26d858e1564090f4fce680844fa7ef8644ae62030022fe165be9315ddf
+Unicode CLDR uk,区域性职位样本的行政区名匹配,https://raw.githubusercontent.com/unicode-org/cldr/main/common/subdivisions/uk.xml,65f4d2daa1f31436bd15f4e281ffaa99d49991ad6327deca249d354ac3779ce3
+Unicode CLDR pl,区域性职位样本的行政区名匹配,https://raw.githubusercontent.com/unicode-org/cldr/main/common/subdivisions/pl.xml,306a67aef7c7c0c5421947d5f53247b959ac5be59862cc9f5a41b39561149a97
+Unicode CLDR de,区域性职位样本的行政区名匹配,https://raw.githubusercontent.com/unicode-org/cldr/main/common/subdivisions/de.xml,7cb92c1ba2bcc2a8f14210c4adc4534260637aacdeeeb7a821fe5a989842b178
+Unicode CLDR it,区域性职位样本的行政区名匹配,https://raw.githubusercontent.com/unicode-org/cldr/main/common/subdivisions/it.xml,d2b6245c56479ee8cbf74eb723120457051eadcd7c27b9a23db88a7660eec666
+Unicode CLDR fr,区域性职位样本的行政区名匹配,https://raw.githubusercontent.com/unicode-org/cldr/main/common/subdivisions/fr.xml,6b8127e03bff045e95517b77b2f74b5c9484761e4389693afe41eb477c45e765
+Unicode CLDR ar,区域性职位样本的行政区名匹配,https://raw.githubusercontent.com/unicode-org/cldr/main/common/subdivisions/ar.xml,4315e41b969f4636a09a3deede46847d5a797f063eb5a9b80428e20d4ce9f451
+Unicode CLDR cs,区域性职位样本的行政区名匹配,https://raw.githubusercontent.com/unicode-org/cldr/main/common/subdivisions/cs.xml,8523180fd353bdb03a393a46f62843fc6a87ae790c4b13c254c8aa5584bbc3a3
+Unicode CLDR kk,区域性职位样本的行政区名匹配,https://raw.githubusercontent.com/unicode-org/cldr/main/common/subdivisions/kk.xml,8da75ef4751d1451622125bf047527b0793172aae8abb09e3de4042697a66001
+Unicode CLDR ko,区域性职位样本的行政区名匹配,https://raw.githubusercontent.com/unicode-org/cldr/main/common/subdivisions/ko.xml,4f11aca12342e7678520502a1871b366407f00c777cb5e51f14ae33b6310eb7a
+Unicode CLDR hu,区域性职位样本的行政区名匹配,https://raw.githubusercontent.com/unicode-org/cldr/main/common/subdivisions/hu.xml,90f14876404c5393eab9d0db0fb583ccd7b98b15ff8f7883716cfae83a33ff06
+Unicode CLDR ro,区域性职位样本的行政区名匹配,https://raw.githubusercontent.com/unicode-org/cldr/main/common/subdivisions/ro.xml,f914793d45b571d76ed9f7880366438cd070cee894659f804f938b6775d7b4d2
+Unicode CLDR tr,区域性职位样本的行政区名匹配,https://raw.githubusercontent.com/unicode-org/cldr/main/common/subdivisions/tr.xml,fe4548c26940ed16a28ab06deb77db7ae9845fbbb0ff3bc42f9cc7d6d45c3480
+"GeoNames (https://www.geonames.org/), CC BY 4.0, https://creativecommons.org/licenses/by/4.0/",根据地名及一级行政区域匹配国家，已规范拼写并与职位地点交叉核对,https://download.geonames.org/export/dump/cities500.zip,9c3148d706e2d65b255df552b3a7e8124ffa5bd98b779a4f6c0f9ad96178a7fa
+"GeoNames (https://www.geonames.org/), CC BY 4.0, https://creativecommons.org/licenses/by/4.0/",根据地名及一级行政区域匹配国家，已规范拼写并与职位地点交叉核对,https://download.geonames.org/export/dump/admin1CodesASCII.txt,f8f097f17c62ce2d751a235be3cae5ca5d099c5794d8eab3afb0385f08f05813
+EXL Talent Acquisition Team Careers,核对 EXL 官方招聘站名称，仅应用于该企业招聘路径,https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/jobs,
