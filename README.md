@@ -8,7 +8,7 @@
 
 ## 从一个平台开始
 
-登录有仓库访问权限的 GitHub 账号，下载 [Greenhouse 主表](https://github.com/xiaoyangyyy/global-job-postings/releases/download/v2026.12.29/postings-ats-greenhouse.zip)（约 41 MB），解压到工作目录。用 [DuckDB](https://duckdb.org/) 直接查询 Parquet 文件。
+无需登录 GitHub 即可直接下载 [Greenhouse 主表](https://github.com/xiaoyangyyy/global-job-postings/releases/download/v2026.12.29/postings-ats-greenhouse.zip)（约 41 MB），解压到工作目录。用 [DuckDB](https://duckdb.org/) 直接查询 Parquet 文件。
 
 ```sql
 SELECT title, company, location, country_code, posted_date, url
@@ -114,4 +114,4 @@ python download.py all
 
 [来源目录](metadata/sources.csv) · [平台访问方式与再发布条件](metadata/ats_access.csv) · [分批合并统计](metadata/merge_by_batch.csv) · [跨来源匹配依据](metadata/linked_postings.csv) · [地名及名录来源](metadata/lookup_sources.csv) · [分字段完整度](metadata/postings_nonnull.csv)
 
-此版本保存在私有仓库。`ats_access.csv` 中的本地整理说明记录采集时的状态。各来源有独立的授权和署名条件，未确认整库具有统一再发布许可。对外共享、商业使用或重新刊登前，请逐项核对来源条款。
+本仓库和发布附件已公开。`ats_access.csv` 中的本地整理说明记录采集时的状态。各来源有独立的授权和署名条件，未确认整库具有统一再发布许可。对外共享、商业使用或重新刊登前，请逐项核对来源条款。
